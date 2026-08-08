@@ -1,2 +1,3 @@
 # Sales-Revenue-Forecaster
 This project builds a Linear Regression model to predict sales using historical sales data.
+Built a regression model to predict product sales from advertising spend across TV, Radio, and Newspaper channels. Performed EDA to explore feature correlations, then compared a baseline Linear Regression against a Ridge Regression tuned via RidgeCV, evaluating both with R², RMSE, and MAE. Found TV and Radio spend to be the strongest positive drivers of sales, while Newspaper spend showed a slight negative association — with Ridge confirming this feature ranking as stable rather than overfit.
